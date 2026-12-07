@@ -35,6 +35,7 @@ claude plugin install celestial-flow --marketplace dafucitis/celestial-flow
 - The moving backdrop draws in the desktop and mobile apps. A terminal session has no backdrop to draw on, so there it does nothing.
 - The first shooting star shows about 4 seconds after a session starts; after that, roughly 7 out of 10 twenty-second stretches get one.
 - If your system is set to reduce motion, you get a still picture of the same scene.
+- If your computer gets very busy, the app may pause the animation and show that still picture instead. Quit and reopen the Claude app to start it moving again.
 
 ## License
 
