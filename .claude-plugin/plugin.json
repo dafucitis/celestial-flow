@@ -1,0 +1,6 @@
+{
+  "name": "celestial-flow",
+  "version": "0.4.2",
+  "description": "Slow fractal currents of blue and green energy behind the chat, with a narrow violet band that rises to the top as the context window fills, and now and then a shooting star trailing pixie dust",
+  "types": "./types/index.d.ts"
+}

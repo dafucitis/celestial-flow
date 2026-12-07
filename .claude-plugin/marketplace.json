@@ -1,0 +1,5 @@
+{
+  "name": "celestial-flow",
+  "owner": { "name": "Well Plaid" },
+  "plugins": [{ "name": "celestial-flow", "source": "./" }]
+}
