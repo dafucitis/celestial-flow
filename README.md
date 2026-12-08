@@ -4,6 +4,13 @@ An animated backdrop mod for the Claude desktop app (Code tab).
 
 Slow fractal currents of blue and green energy drift behind the chat. A narrow violet band rises from the bottom as Claude's context window fills, and reaches the top when it's full. And every so often, a shooting star crosses the window trailing gold pixie dust.
 
+![Celestial Flow behind the Claude desktop app: blue and green currents either side of the chat, the violet context band along the bottom](media/window.jpg)
+
+<p align="center">
+  <img src="media/shooting-star.webp" width="300" alt="A shooting star crossing the backdrop, leaving a trail of gold sparkles">
+  <br><em>A shooting star, close up</em>
+</p>
+
 Free to use, made by [Well Plaid](https://www.youtube.com/@wellplaid).
 
 ## Install
